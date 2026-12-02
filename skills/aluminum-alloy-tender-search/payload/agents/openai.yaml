@@ -1,0 +1,20 @@
+display_name: "铝合金招投标商机查询"
+display_name_en: "Aluminum Alloy Tender Search"
+short_description: "查询铝合金招投标商机，按原文核验牌号、规格、表面处理和交货要求"
+description: "查询铝型材、铝板等铝合金招标、中标与采购意向，区分原材料、加工供货和门窗幕墙等成品工程；默认全国近30个自然日第1页、每页10条，分析默认近6个月且最多5页有限样本。"
+default_prompt: "使用 $aluminum-alloy-tender-search 查询铝合金招投标商机，说明范围、采购阶段及待核验事项。"
+examples_zh:
+  - "查询全国近30天铝合金招投标商机，先展示第1页。"
+  - "查江苏6061铝板和6063铝型材采购项目，核验规格、状态、表面处理和交货要求。"
+  - "分析近6个月铝合金招标与中标公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide aluminum alloy tender opportunities from the past 30 days, starting with page one."
+  - "Find 6061 aluminum plate and 6063 profile procurement in Jiangsu; verify specifications, temper, finish and delivery requirements."
+  - "Analyze the regional distribution of aluminum alloy tender and award notices over six months, stating sample limits."
+interface:
+  display_name: "铝合金招投标商机查询"
+  display_name_en: "Aluminum Alloy Tender Search"
+  short_description: "查询铝合金招投标商机，按原文核验牌号、规格、表面处理和交货要求"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $aluminum-alloy-tender-search 查询全国近30天铝合金招投标商机，先展示第1页。"
